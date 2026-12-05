@@ -1,0 +1,24 @@
+# Workflow
+# Should have Name
+# Jobs
+# Should be inside the workflow
+# Steps
+# Should be inside the job
+# Actions
+# should be inside the steps
+# On tells when workflows should run
+# Jobs tells what the workflow should fo, there can be one or more jobs, 
+# job is an object so needs Indentation
+# say hello is first job
+# ubuntu latest is ephermal conatiner 
+# That ephermal conatiner will have steps to execute
+# run is command to execute on ephermal conatiner.
+name: Hello
+on:
+  workflow_dispatch:
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
