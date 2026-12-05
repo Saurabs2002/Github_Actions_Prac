@@ -1,4 +1,4 @@
-# this code from flask app to test the linting flow
+# this code from flask app to test the linting flow added --fix in linting.yml file
 from flask import Flask, render_template
 app = Flask(__name__)
 
