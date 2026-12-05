@@ -1,4 +1,4 @@
-# this code from flask app
+# this code from flask app to test the linting
 from flask import Flask, render_template
 app = Flask(__name__)
 
